@@ -47,7 +47,7 @@
 <a id="about"></a>
 ## 🔬 About & Research Focus
 
-I am a B.Tech. undergraduate at **IEM Kolkata** working at the intersection of **power systems and computing**. My research models how cloud and AI data centers draw power—combining stochastic workload models, component-level load models, and power-system simulation—to evaluate their impact on grid stability. In parallel, I work on **multi-agent systems**, focusing on stochastic models of multi-agent LLM workflows and safe multi-agent reinforcement learning.
+I am a B.Tech. undergraduate at **IEM Kolkata** working at the intersection of **power systems and computing**. My research models how cloud and AI data centers draw power-combining stochastic workload models, component-level load models, and power-systems simulation to evaluate their impact on grid stability. In parallel, I work on **multi-agent systems**, focusing on stochastic models of multi-agent LLM workflows and safe multi-agent reinforcement learning.
 
 | Profile | Details |
 |---|---|
