@@ -82,8 +82,8 @@ flowchart LR
 
 | Title | Venue | Status | Artifacts |
 |---|---|---|---|
-| A Non-Homogeneous Poisson Process Framework for Dynamic Load Modeling of LLM Inference in GPU Clusters | ICEPE 2026 | ![Accepted](https://img.shields.io/badge/Accepted-10B981?style=flat-square) | — |
-| Constrained Multi-Agent RL with a Convex Safety Projection for Charging a Mixed 2W/3W/4W EV Fleet on a Weak Low-Voltage Network | IEEE GECA 2027 | ![Under Review](https://img.shields.io/badge/Under_Review-F59E0B?style=flat-square) | [Code](https://github.com/Himanshu3122/Constrained-Multi-Agent-RL-for-Charging-a-Mixed-2W-3W-4W-EV-Fleet-on-a-Weak-Low-Voltage-Network) |
+| A Non-Homogeneous Poisson Process Framework for Dynamic Load Modeling of LLM Inference in GPU Clusters | IEEE ICEPE 2026 | ![Accepted](https://img.shields.io/badge/Accepted-10B981?style=flat-square) | — |
+| Physics-Informed Attack Detection and Shielded Multi-Agent Mitigation for Inverter-Dominated Distribution Grids: A Simulation Study | IEEE ECAI 2027 | ![Accepted](https://img.shields.io/badge/Accepted-10B981?style=flat-square) | [Code](https://github.com/Himanshu3122/Physics-Informed-Intrusion-Detection-and-Mitigation-for-Inverter-Dominated-Distribution-Grids) |
 | A Decoupled Bivariate Workload-to-Power Model for Multi-Tenant Data Centers | IEEE ICPC2T 2027 | ![Under Review](https://img.shields.io/badge/Under_Review-F59E0B?style=flat-square) | [Code](https://github.com/Himanshu3122/Bivariate-Modeling-of-Green-Data-Center-Power-Analysis) |
 | A Component-Level Dynamic Load and UPS Reconnection Modelling Framework for Transient Stability Analysis of Grid-Connected Data Centers | IEEE Systems Journal | ![Under Review](https://img.shields.io/badge/Under_Review-F59E0B?style=flat-square) | — |
 | Resilient Consensus Under Time-Varying Delays and Adversarial Agents: Safety, Rates, and Delay-Induced Equivocation | Kybernetika | ![Under Review](https://img.shields.io/badge/Under_Review-F59E0B?style=flat-square) | [Preprint](https://www.preprints.org/manuscript/202611.0552) · [Code](https://github.com/Himanshu3122/Resilient-Consensus-Under-Time-Varying-Delays-and-Adversarial-Agents.) |
